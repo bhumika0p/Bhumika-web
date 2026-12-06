@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bhumika Poudel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand">Bhumika Poudel</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#thoughts">Thoughts</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-top">
+      <div class="photo"><img src="images/bhumika.jpg" alt="Bhumika Poudel"></div>
+      <div>
+        <h1>Hi I am Bhumika Poudel</h1>
+        <p class="address">Pokhara, Nepal</p>
+      </div>
+    </div>
+    <p>Welcome to my corner of the internet. This is where I share my thoughts, ideas, experiences,
+      and the lessons I'm learning along the way. I hope you find something here that inspires you
+      or gives you a new perspective.</p>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap about">
+    <h2>About</h2>
+    <p>I'm a student at Janapriya Multiple Campus, pursuing a Bachelor's in Information Technology
+      and Management (BITM).</p>
+    <p>I believe progress matters more than perfection. Every small step forward is a victory, and
+      every mistake is an opportunity to learn. Growth comes from showing up consistently, not from
+      being perfect.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <ul class="skills-list">
+      <li>Coding</li>
+      <li>Writing</li>
+      <li>Research</li>
+      <li>Problem Solving</li>
+    </ul>
+  </div>
+</section>
+
+<section id="thoughts">
+  <div class="wrap">
+    <h2>Thoughts</h2>
+    <div class="thought">
+      <span class="date">July 2026</span>
+      <h3>Did I Actually Win or Lose?</h3>
+      <div class="full-text">
+        <p>There are moments when I find myself asking a simple yet difficult question: "Did I
+          actually win or lose?" It is a question that has stayed with me for a long time.</p>
+        <p>Looking back on my journey, I have realized that not every defeat is a failure, and not
+          every victory brings true satisfaction. There were times when I didn't achieve what I
+          wanted, and I believed I had lost. Those moments were painful, but they quietly taught me
+          resilience, patience, and the importance of moving forward.</p>
+        <p>Then came the moments I had been waiting for, the moments of success. Yet, I discovered
+          that the happiness they brought was often temporary. The excitement faded, and I found
+          myself searching for something more meaningful.</p>
+        <p>That made me wonder if life is really about winning or losing at all.</p>
+        <p>Today, I believe the answer is different. Life isn't measured only by achievements or
+          failures. It's measured by how we grow through every challenge, every disappointment, and
+          every success. Each experience shapes us into the person we are becoming.</p>
+        <p>So, when I ask myself, "Did I actually win or lose?" My answer is: I did both. I lost
+          enough to learn, and I won enough to keep believing. Every step, whether it felt like
+          victory or defeat, became part of my journey.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact">
+    <h2>Contact</h2>
+    <p>Have something in mind, or just want to say hi? Find me here:</p>
+    <div class="contact-links">
+      <a href="https://www.facebook.com/share/1Bn8fA9jsm/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.instagram.com/iam_bhumika0?igsh=bmVrdWJ4ZDJqN2pu&utm_source=qr" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Bhumika Poudel</div>
+</footer>
+
+</body>
+</html>
